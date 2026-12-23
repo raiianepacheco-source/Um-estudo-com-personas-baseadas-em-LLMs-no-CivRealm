@@ -1,0 +1,20 @@
+{
+  "id": "PT05-GKH-001",
+  "nome": "Gengis Khan",
+  "revisao": "0.1-hipoteses-exploratorias",
+  "nota_metodologica": "Duas categorias de entrada comuns. As frases sao hipoteses de codificacao para comparar agentes, nao diagnosticos psicologicos historicos. As pontuacoes das cartas nao sao parametros de entrada. Qualquer estrategia observada sera avaliada somente depois da simulacao.",
+  "perfil_psicologico": {
+    "abertura_a_experiencias": "disposicao para operar em contextos novos (hipotese exploratoria)",
+    "prudencia_e_tolerancia_ao_risco": "maior aceitacao de riscos em decisao (hipotese exploratoria)",
+    "estilo_de_decisao": "decisao firme e rapidez operacional (hipotese exploratoria)",
+    "orientacao_cooperativa": "cooperacao condicionada a objetivos e acordos (hipotese exploratoria)"
+  },
+  "preferencias_governanca": {
+    "educacao": "sem prioridade especifica validada nesta codificacao",
+    "ciencia_e_tecnologia": "uso pragmatico de conhecimento util a administracao (hipotese a verificar)",
+    "economia": "interesse em organizacao de recursos e circulacao economica (hipotese a verificar)",
+    "diplomacia": "negociacao e acordos quando oportunos (hipotese exploratoria)",
+    "defesa": "organizacao e capacidade militar",
+    "infraestrutura": "mobilidade territorial e logistica (hipotese exploratoria)"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "PT05-DP2-001",
+  "nome": "Dom Pedro II",
+  "revisao": "0.1-hipoteses-exploratorias",
+  "nota_metodologica": "Duas categorias de entrada comuns. As frases sao hipoteses de codificacao para comparar agentes, nao diagnosticos psicologicos historicos. As pontuacoes das cartas nao sao parametros de entrada. Qualquer estrategia observada sera avaliada somente depois da simulacao.",
+  "perfil_psicologico": {
+    "abertura_a_experiencias": "curiosidade intelectual e interesse por conhecimento (hipotese exploratoria)",
+    "prudencia_e_tolerancia_ao_risco": "tendencia deliberativa; nivel de risco nao validado historicamente",
+    "estilo_de_decisao": "disciplina e deliberacao (hipotese exploratoria)",
+    "orientacao_cooperativa": "abertura a interlocucao e cooperacao institucional (hipotese exploratoria)"
+  },
+  "preferencias_governanca": {
+    "educacao": "apoio a instituicoes de ensino",
+    "ciencia_e_tecnologia": "incentivo a ciencia, artes e modernizacao tecnica",
+    "economia": "interesse por infraestrutura e condicoes de desenvolvimento",
+    "diplomacia": "interlocucao internacional",
+    "defesa": "sem prioridade especifica validada nesta codificacao",
+    "infraestrutura": "interesse por infraestrutura e inovacoes"
+  }
+}

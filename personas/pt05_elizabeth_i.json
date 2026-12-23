@@ -1,0 +1,20 @@
+{
+  "id": "PT05-EL1-001",
+  "nome": "Elizabeth I",
+  "revisao": "0.1-hipoteses-exploratorias",
+  "nota_metodologica": "Duas categorias de entrada comuns. As frases sao hipoteses de codificacao para comparar agentes, nao diagnosticos psicologicos historicos. As pontuacoes das cartas nao sao parametros de entrada. Qualquer estrategia observada sera avaliada somente depois da simulacao.",
+  "perfil_psicologico": {
+    "abertura_a_experiencias": "abertura seletiva a novas oportunidades (hipotese exploratoria)",
+    "prudencia_e_tolerancia_ao_risco": "prudencia e avaliacao de riscos (hipotese exploratoria)",
+    "estilo_de_decisao": "deliberacao e adaptacao a circunstancias (hipotese exploratoria)",
+    "orientacao_cooperativa": "negociacao seletiva, preservando autonomia nas decisoes (hipotese exploratoria)"
+  },
+  "preferencias_governanca": {
+    "educacao": "sem prioridade especifica validada nesta codificacao",
+    "ciencia_e_tecnologia": "abertura a tecnologias de navegacao e comunicacao (hipotese a verificar)",
+    "economia": "interesse em atividades comerciais e intercambio economico",
+    "diplomacia": "negociacoes e relacoes internacionais",
+    "defesa": "interesse em seguranca territorial",
+    "infraestrutura": "interesse em rotas e mecanismos para facilitar comercio (hipotese a verificar)"
+  }
+}

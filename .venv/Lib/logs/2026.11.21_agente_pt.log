@@ -1,0 +1,12 @@
+2026-11-21 18:43:13,040 DEBUG [freeciv_base_env.py:179] Reset with port: 6001
+2026-11-21 18:43:13,040 INFO [civ_connection.py:216] Connecting to server at localhost ...
+2026-11-21 18:43:13,051 DEBUG [civ_controller.py:410] Player None get_info. Turn: 1
+2026-11-21 18:43:13,056 INFO [civ_connection.py:85] Connected!
+2026-11-21 18:43:13,060 DEBUG [client_state.py:211] Log in to port 6001
+2026-11-21 18:43:13,060 DEBUG [client_state.py:213] Log in message: {'pid': 4, 'username': 'agente_pt', 'capability': '+Freeciv.Web.Devel-3.3', 'version_label': '-dev', 'major_version': 2, 'minor_version': 5, 'patch_version': 99, 'port': 6001, 'password': '4488a2b98a41475ebff42e1de187e5c3f57024a2a96ca4a3e7afabc708d17c56c709dc8b04f7a693a13348bdd04bdf6c0125fbcca372626b0e18d5312451f74e', 'subject': None}
+2026-11-21 18:43:13,066 DEBUG [civ_connection.py:63] Remove server timeout callback.
+2026-11-21 18:43:13,066 INFO [civ_connection.py:67] ('Received packets id: ', [5])
+2026-11-21 18:43:13,066 INFO [civ_controller.py:507] ('Waiting for: ', [])
+2026-11-21 18:43:13,066 DEBUG [base_controller.py:74] Receiving packet: {'pid': 5, 'message': 'Error: Could not authenticate user. If you find a bug, please report it.', 'you_can_join': False, 'conn_id': -1}
+2026-11-21 18:43:13,066 DEBUG [client_state.py:338] Join response packet: {'pid': 5, 'message': 'Error: Could not authenticate user. If you find a bug, please report it.', 'you_can_join': False, 'conn_id': -1}
+2026-11-21 18:43:13,066 ERROR [civ_connection.py:74] RuntimeError('Log in rejected: Error: Could not authenticate user. If you find a bug, please report it.')

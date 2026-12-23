@@ -1,0 +1,9 @@
+{
+  "n_passos": 94,
+  "n_com_acoes": 69,
+  "acoes_validas_llm": 46,
+  "acoes_de_reserva": 23,
+  "turno_maximo": 25,
+  "n_cidades_max": 1,
+  "soma_recompensas": 2.0
+}

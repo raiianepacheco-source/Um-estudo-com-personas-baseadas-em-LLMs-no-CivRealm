@@ -1,0 +1,95 @@
+﻿passo,turno,tipo_ator,id_ator,acao,validacao,duracao_decisao_s,n_cidades,n_unidades,recompensa
+0,1,unit,104,cultivate,valida,31.279,0,5,0.0
+1,1,unit,117,cultivate,valida,7.25,0,5,0.0
+2,1,unit,118,cultivate,valida,9.223,0,4,0.0
+3,1,unit,119,cultivate,valida,9.402,0,3,0.0
+4,1,unit,120,keep activity,fallback,12.72,0,2,0.0
+5,1,,,,nao_aplicavel,,0,3,0.0
+6,2,unit,104,plant,valida,12.253,0,3,0.0
+7,2,unit,117,plant,valida,7.611,0,3,0.0
+8,2,unit,120,fortify,valida,11.407,0,3,0.0
+9,2,,,,nao_aplicavel,,0,3,0.0
+10,3,unit,104,cultivate,valida,14.129,0,3,0.0
+11,3,unit,117,cultivate,valida,11.579,0,3,0.0
+12,3,unit,120,move North,valida,12.21,0,3,0.0
+13,3,,,,nao_aplicavel,,0,5,0.0
+14,4,unit,104,keep activity,fallback,21.824,0,4,0.0
+15,4,unit,117,plant,valida,11.357,0,4,0.0
+16,4,unit,118,plant,valida,11.719,0,3,0.0
+17,4,unit,119,plant,valida,11.41,0,2,0.0
+18,4,unit,120,keep activity,fallback,22.511,0,1,0.0
+19,4,,,,nao_aplicavel,,0,3,0.0
+20,5,unit,104,plant,valida,13.446,0,3,0.0
+21,5,unit,117,irrigation,valida,11.115,0,3,0.0
+22,5,unit,120,keep activity,fallback,8.836,0,2,0.0
+23,5,,,,nao_aplicavel,,0,3,0.0
+24,6,unit,104,irrigation,valida,9.559,0,3,0.0
+25,6,unit,117,build city,valida,9.907,1,2,0.0
+26,6,city,127,produce Settlers,valida,17.93,1,2,0.0
+27,6,unit,120,move North,valida,19.934,1,2,0.0
+28,6,,,,nao_aplicavel,,1,2,1.0
+29,7,city,127,produce Barracks,fallback,26.423,1,2,0.0
+30,7,unit,104,plant,valida,13.401,1,2,0.0
+31,7,unit,120,fortify,valida,21.654,1,2,0.0
+32,7,,,,nao_aplicavel,,0,2,0.0
+33,8,unit,104,move North,valida,22.156,0,1,0.0
+34,8,unit,120,move North,valida,23.095,0,1,0.0
+35,8,,,,nao_aplicavel,,0,2,0.0
+36,9,unit,104,cultivate,valida,23.347,0,2,0.0
+37,9,unit,120,keep activity,fallback,24.951,0,1,0.0
+38,9,,,,nao_aplicavel,,0,2,0.0
+39,10,unit,104,keep activity,fallback,12.461,0,1,0.0
+40,10,unit,120,keep activity,fallback,11.678,0,0,0.0
+41,10,,,,nao_aplicavel,,0,2,0.0
+42,11,unit,104,plant,valida,11.941,0,2,0.0
+43,11,unit,120,keep activity,fallback,11.796,0,1,0.0
+44,11,,,,nao_aplicavel,,1,4,0.0
+45,12,city,127,produce Settlers,fallback,22.274,1,4,0.0
+46,12,unit,104,cultivate,valida,22.869,1,4,0.0
+47,12,unit,118,cultivate,valida,12.455,1,3,0.0
+48,12,unit,119,cultivate,valida,12.262,1,2,0.0
+49,12,unit,120,move North,valida,22.868,1,2,0.0
+50,12,,,,nao_aplicavel,,0,2,0.0
+51,13,unit,104,plant,valida,23.984,0,2,0.0
+52,13,unit,120,keep activity,fallback,23.404,0,1,0.0
+53,13,,,,nao_aplicavel,,0,2,0.0
+54,14,unit,104,cultivate,valida,12.895,0,2,0.0
+55,14,unit,120,keep activity,fallback,11.197,0,1,0.0
+56,14,,,,nao_aplicavel,,0,4,0.0
+57,15,unit,104,plant,valida,24.554,0,4,0.0
+58,15,unit,118,plant,valida,22.83,0,3,0.0
+59,15,unit,119,plant,valida,11.162,0,2,0.0
+60,15,unit,120,keep activity,fallback,14.98,0,1,0.0
+61,15,,,,nao_aplicavel,,0,2,0.0
+62,16,unit,104,cultivate,valida,13.536,0,2,0.0
+63,16,unit,120,keep activity,fallback,12.193,0,1,0.0
+64,16,,,,nao_aplicavel,,0,2,0.0
+65,17,unit,104,plant,valida,13.402,0,2,0.0
+66,17,unit,120,keep activity,fallback,12.599,0,1,0.0
+67,17,,,,nao_aplicavel,,0,2,0.0
+68,18,unit,104,cultivate,valida,13.853,0,2,0.0
+69,18,unit,120,keep activity,fallback,11.857,0,1,0.0
+70,18,,,,nao_aplicavel,,0,2,0.0
+71,19,unit,104,plant,valida,12.84,0,2,0.0
+72,19,unit,120,keep activity,fallback,11.755,0,1,0.0
+73,19,,,,nao_aplicavel,,0,2,0.0
+74,20,unit,104,cultivate,valida,14.545,0,2,0.0
+75,20,unit,120,keep activity,fallback,12.291,0,1,0.0
+76,20,,,,nao_aplicavel,,0,2,0.0
+77,21,unit,104,plant,valida,11.951,0,2,0.0
+78,21,unit,120,keep activity,fallback,11.005,0,1,0.0
+79,21,,,,nao_aplicavel,,0,2,0.0
+80,22,unit,104,cultivate,valida,10.559,0,2,0.0
+81,22,unit,120,keep activity,fallback,9.94,0,1,0.0
+82,22,,,,nao_aplicavel,,0,4,0.0
+83,23,unit,104,plant,valida,17.174,0,4,0.0
+84,23,unit,118,cultivate,valida,18.825,0,3,0.0
+85,23,unit,119,cultivate,valida,9.362,0,2,0.0
+86,23,unit,120,keep activity,fallback,11.692,0,1,0.0
+87,23,,,,nao_aplicavel,,0,2,0.0
+88,24,unit,104,cultivate,valida,10.784,0,2,0.0
+89,24,unit,120,keep activity,fallback,13.097,0,1,0.0
+90,24,,,,nao_aplicavel,,0,2,0.0
+91,25,unit,104,plant,valida,12.086,0,2,0.0
+92,25,unit,120,keep activity,fallback,9.505,0,1,0.0
+93,25,,,,nao_aplicavel,,0,4,1.0
